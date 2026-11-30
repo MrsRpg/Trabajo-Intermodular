@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://b7w57v3j73bmc"]
+
+[ext_resource type="Script" uid="uid://ci0scfvidlnn2" path="res://character_body_2d.gd" id="1_wtcfe"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_g4v7s"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yf5fn"]
+size = Vector2(250, 20)
+
+[node name="Node2D" type="Node2D" unique_id=1449809572]
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=1398673905]
+position = Vector2(219, 101)
+script = ExtResource("1_wtcfe")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=2050871361]
+shape = SubResource("CapsuleShape2D_g4v7s")
+
+[node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=919722431]
+position_smoothing_enabled = true
+
+[node name="RigidBody2D" type="StaticBody2D" parent="." unique_id=172162147]
+position = Vector2(630, 249)
+scale = Vector2(6.439999, 2.1199996)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RigidBody2D" unique_id=948155570]
+position = Vector2(7.6293945e-06, 0)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("RectangleShape2D_yf5fn")
